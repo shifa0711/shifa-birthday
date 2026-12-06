@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FCE8EF">
+
+    <title>Her Beautiful World | Shifa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/gallery.css">
+</head>
+
+<body>
+
+    <div class="background-decoration">
+        <span class="flower flower-one">✿</span>
+        <span class="flower flower-two">❀</span>
+        <span class="flower flower-three">✿</span>
+        <span class="flower flower-four">❀</span>
+    </div>
+
+    <main class="photo-gallery-page">
+
+        <section class="photo-gallery-hero">
+
+            <p class="gallery-eyebrow">
+                A LITTLE COLLECTION OF MEMORIES
+            </p>
+
+            <h1>
+                Her Beautiful
+                <span>World</span>
+            </h1>
+
+            <p class="gallery-description">
+                Every picture has a story.
+                Every memory has a special place.
+            </p>
+
+            <div class="gallery-intro">
+                <span>🌷</span>
+                <h2>A Little World of Memories</h2>
+                <p>
+                    Twenty little moments, countless beautiful memories.
+                    A collection made just for you.
+                </p>
+            </div>
+
+            <div class="memory-section">
+                <div class="memory-heading">
+                    <p>CAPTURED MOMENTS</p>
+                    <h2>Beautiful Memories</h2>
+                    <span>20 moments to make you smile ♡</span>
+                </div>
+
+                <div class="photo-grid" id="photoGrid"></div>
+            </div>
+
+            <div class="gallery-quotes" id="galleryQuotes">
+                <p class="gallery-eyebrow">A FEW LITTLE WORDS</p>
+                <h2>Little Reminders</h2>
+                <div id="quoteList"></div>
+            </div>
+
+            <div class="gallery-navigation">
+                <a href="letter.html" class="read-letter-button">
+                    Read Your Birthday Letter ♡
+                </a>
+
+                <a href="index.html" class="back-home">
+                    ← Back to Birthday Surprise
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PHOTO LIGHTBOX -->
+
+    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button>
+
+        <button class="lightbox-nav previous-photo" id="previousPhoto" aria-label="Previous photo">‹</button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Memory photo" id="lightboxImage">
+            <p id="lightboxCaption"></p>
+        </div>
+
+        <button class="lightbox-nav next-photo" id="nextPhoto" aria-label="Next photo">›</button>
+
+    </div>
+
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/gallery.js"></script>
+
+</body>
+
+</html>

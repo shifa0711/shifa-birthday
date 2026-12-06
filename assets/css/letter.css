@@ -1,0 +1,675 @@
+/* =================================
+   SHIFA BIRTHDAY LETTER
+================================= */
+
+.letter-page {
+  position: relative;
+  z-index: 1;
+
+  min-height: 100vh;
+
+  padding: 35px 18px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+/* =================================
+   LETTER INTRO
+================================= */
+
+.letter-intro {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 40px 25px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.72);
+
+  border: 1px solid white;
+
+  border-radius: 30px;
+
+  box-shadow: 0 20px 60px rgba(115, 84, 102, 0.12);
+
+  animation: letterAppear 1s ease;
+}
+
+.letter-intro[hidden],
+.letter-content[hidden] {
+  display: none;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.letter-eyebrow {
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  color: var(--champagne-gold);
+}
+
+.letter-intro h1 {
+  margin-top: 25px;
+
+  font-family: var(--heading-font);
+
+  font-size: clamp(35px, 7vw, 48px);
+
+  font-weight: 500;
+
+  color: var(--muted-plum);
+}
+
+.letter-intro h1 span {
+  display: block;
+
+  font-style: italic;
+
+  color: var(--dusty-rose);
+}
+
+.letter-description {
+  max-width: 350px;
+
+  margin: 20px auto;
+
+  font-size: 13px;
+
+  line-height: 1.9;
+
+  color: #927a88;
+}
+
+/* =================================
+   ENVELOPE
+================================= */
+
+.envelope-container {
+  width: 230px;
+
+  height: 165px;
+
+  margin: 45px auto 25px;
+
+  position: relative;
+
+  cursor: pointer;
+
+  perspective: 1000px;
+}
+
+.envelope {
+  position: relative;
+
+  width: 100%;
+
+  height: 100%;
+
+  filter: drop-shadow(0 12px 15px rgba(115, 84, 102, 0.16));
+}
+
+.envelope-back {
+  position: absolute;
+
+  inset: 0;
+
+  background: #e8b8c8;
+
+  border-radius: 8px;
+}
+
+.envelope-paper {
+  position: absolute;
+
+  width: 85%;
+
+  height: 85%;
+
+  left: 7.5%;
+
+  bottom: 5%;
+
+  background: #fff8f0;
+
+  transition: transform 1s ease;
+}
+
+.envelope-front {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(135deg, #f4ceda, #d9a7b8);
+
+  clip-path: polygon(0 35%, 50% 75%, 100% 35%, 100% 100%, 0 100%);
+
+  border-radius: 8px;
+
+  z-index: 3;
+}
+
+.envelope-flap {
+  position: absolute;
+
+  inset: 0;
+
+  background: #e7b4c5;
+
+  clip-path: polygon(0 0, 100% 0, 50% 65%);
+
+  transform-origin: top center;
+
+  transition: transform 0.8s ease;
+
+  z-index: 4;
+}
+
+.envelope-seal {
+  position: absolute;
+
+  top: 46%;
+
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 35px;
+
+  height: 35px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: var(--champagne-gold);
+
+  color: white;
+
+  font-size: 20px;
+
+  z-index: 5;
+
+  transition: opacity 0.4s;
+}
+
+/* ENVELOPE OPEN ANIMATION */
+
+.envelope-container.opened .envelope-flap {
+  transform: rotateX(180deg);
+
+  z-index: 1;
+}
+
+.envelope-container.opened .envelope-seal {
+  opacity: 0;
+}
+
+.envelope-container.opened .envelope-paper {
+  transform: translateY(-90px);
+}
+
+/* =================================
+   ENVELOPE CAPTION
+================================= */
+
+.envelope-caption {
+  margin: 20px 0;
+
+  font-family: var(--heading-font);
+
+  font-size: 15px;
+
+  font-style: italic;
+
+  color: var(--dusty-rose);
+}
+
+/* =================================
+   OPEN BUTTON
+================================= */
+
+.open-letter-button,
+.continue-final-button {
+  padding: 15px 30px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, var(--dusty-rose), var(--muted-plum));
+
+  color: white;
+
+  font-family: var(--body-font);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.open-letter-button:hover,
+.continue-final-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(115, 84, 102, 0.2);
+}
+
+/* =================================
+   LETTER CONTENT
+================================= */
+
+.letter-content {
+  width: 100%;
+
+  max-width: 650px;
+
+  margin: auto;
+
+  animation: letterAppear 1s ease;
+}
+
+.letter-paper {
+  position: relative;
+
+  padding: 45px 38px;
+
+  background: #fffdf8;
+
+  border: 1px solid #f1e3d8;
+
+  border-radius: 5px;
+
+  box-shadow: 0 15px 50px rgba(115, 84, 102, 0.13);
+}
+
+.letter-decoration {
+  text-align: center;
+
+  font-size: 35px;
+
+  margin-bottom: 20px;
+}
+
+.letter-date {
+  text-align: center;
+
+  color: var(--champagne-gold);
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.letter-paper h2 {
+  margin: 25px 0;
+
+  text-align: center;
+
+  font-family: var(--heading-font);
+
+  font-size: clamp(28px, 6vw, 40px);
+
+  font-weight: 500;
+
+  color: var(--muted-plum);
+}
+
+.letter-paper h2 span {
+  color: var(--dusty-rose);
+
+  font-style: italic;
+}
+
+.letter-divider {
+  margin: 25px 0;
+
+  text-align: center;
+
+  color: var(--champagne-gold);
+}
+
+/* LETTER BODY */
+
+.letter-body {
+  font-family: var(--body-font);
+
+  font-size: 14px;
+
+  line-height: 2;
+
+  color: #765f6e;
+
+  white-space: pre-line;
+}
+
+.letter-signoff {
+  margin-top: 35px;
+
+  text-align: right;
+
+  font-family: var(--heading-font);
+
+  font-style: italic;
+
+  color: var(--muted-plum);
+}
+
+.letter-signoff span {
+  display: block;
+
+  margin-top: 10px;
+
+  color: var(--dusty-rose);
+
+  font-size: 17px;
+}
+
+/* CONTINUE BUTTON */
+
+.continue-final-button {
+  display: block;
+
+  margin: 30px auto 10px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 480px) {
+  .letter-page {
+    padding: 18px 14px;
+  }
+
+  .letter-intro {
+    padding: 35px 20px;
+  }
+
+  .letter-paper {
+    padding: 35px 22px;
+  }
+
+  .letter-body {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .envelope-container {
+    width: 210px;
+    height: 150px;
+  }
+}
+
+/* =================================
+   PHASE 6: FINAL BIRTHDAY SCREEN
+================================= */
+
+.final-birthday-screen {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 30px 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: finalReveal 1.2s ease forwards;
+}
+
+.final-birthday-screen[hidden] {
+  display: none;
+}
+
+@keyframes finalReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.final-birthday-card {
+  width: 100%;
+  max-width: 560px;
+
+  padding: 45px 30px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  border: 1px solid white;
+
+  border-radius: 30px;
+
+  box-shadow: 0 20px 60px rgba(115, 84, 102, 0.12);
+}
+
+.final-eyebrow {
+  color: var(--champagne-gold);
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.final-flowers {
+  margin: 25px 0;
+
+  font-size: 35px;
+
+  animation: finalFloat 3s ease-in-out infinite;
+}
+
+@keyframes finalFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.final-birthday-card h2 {
+  font-family: var(--heading-font);
+
+  font-size: clamp(30px, 7vw, 44px);
+
+  font-weight: 500;
+
+  line-height: 1.35;
+
+  color: var(--muted-plum);
+}
+
+.final-birthday-card h2 span {
+  display: block;
+
+  font-style: italic;
+
+  color: var(--dusty-rose);
+}
+
+.final-birthday-card h3 {
+  margin-top: 12px;
+
+  font-family: var(--heading-font);
+
+  font-size: 22px;
+
+  font-weight: 500;
+
+  color: var(--muted-plum);
+}
+
+.final-divider {
+  margin: 25px 0;
+
+  color: var(--champagne-gold);
+}
+
+.final-message {
+  max-width: 420px;
+
+  margin: auto;
+
+  font-size: 14px;
+
+  line-height: 2;
+
+  color: #927a88;
+}
+
+.final-dua-card {
+  margin: 30px 0;
+
+  padding: 25px 20px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(135deg, #fff0f4, #f0e5f7);
+}
+
+.final-dua-heading {
+  margin-bottom: 15px;
+
+  font-family: var(--heading-font);
+
+  font-size: 19px;
+
+  color: var(--muted-plum);
+}
+
+.final-dua-card > p:not(.final-dua-heading) {
+  font-size: 13px;
+
+  line-height: 1.9;
+
+  color: #806779;
+}
+
+.final-dua-card .final-urdu {
+  margin-top: 20px;
+
+  font-size: 19px;
+
+  line-height: 2;
+
+  color: var(--muted-plum);
+
+  direction: rtl;
+}
+
+.final-flower {
+  margin: 20px 0;
+
+  font-size: 35px;
+}
+
+.final-closing {
+  font-family: var(--heading-font);
+
+  font-size: 16px;
+
+  font-style: italic;
+
+  color: var(--dusty-rose);
+}
+
+.restart-button {
+  margin-top: 25px;
+
+  padding: 14px 25px;
+
+  border: 1px solid var(--dusty-rose);
+
+  border-radius: 12px;
+
+  background: transparent;
+
+  color: var(--muted-plum);
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.restart-button:hover {
+  background: var(--dusty-rose);
+
+  color: white;
+
+  transform: translateY(-3px);
+}
+
+.final-footer {
+  margin-top: 25px;
+
+  font-family: var(--heading-font);
+
+  font-size: 12px;
+
+  font-style: italic;
+
+  color: var(--dusty-rose);
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .final-birthday-screen {
+    padding: 18px 14px;
+  }
+
+  .final-birthday-card {
+    padding: 35px 20px;
+  }
+
+  .final-dua-card {
+    padding: 22px 15px;
+  }
+}

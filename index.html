@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FCE8EF">
+
+    <meta name="description" content="A little birthday surprise created with care for Shifa Sharmin.">
+
+    <title>A Little World of Shifa 🌷</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Decorative Background -->
+    <div class="background-decoration">
+        <span class="flower flower-one">✿</span>
+        <span class="flower flower-two">❀</span>
+        <span class="flower flower-three">✿</span>
+        <span class="flower flower-four">❀</span>
+    </div>
+
+    <main>
+
+        <!-- WELCOME SCREEN -->
+        <section class="welcome-screen">
+
+            <div class="welcome-card">
+
+                <p class="top-label">
+                    A SPECIAL DAY FOR SOMEONE SPECIAL
+                </p>
+
+                <h1>
+                    A Little World<br>
+                    <span>of Shifa</span>
+                </h1>
+
+                <p class="welcome-description">
+                    A little surprise has been created
+                    with care, just for you.
+                </p>
+
+                <!-- GIFT BOX -->
+                <div class="gift-container">
+
+                    <div class="gift-box" id="giftBox">
+
+                        <div class="gift-lid">
+                            <div class="gift-bow"></div>
+                        </div>
+
+                        <div class="gift-body">
+                            <div class="gift-ribbon"></div>
+                        </div>
+
+                    </div>
+
+                    <p class="gift-caption">
+                        A little gift awaits you ♡
+                    </p>
+
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="password-section">
+
+                    <label for="password">
+                        Enter your secret password
+                    </label>
+
+                    <div class="password-input-wrapper">
+
+                        <span class="lock-icon">♡</span>
+
+                        <input type="password" id="password" placeholder="Enter password" autocomplete="off">
+
+                        <button type="button" id="togglePassword" aria-label="Show password">
+                            ◉
+                        </button>
+
+                    </div>
+
+                    <p class="error-message" id="errorMessage"></p>
+
+                    <button class="unlock-button" id="unlockButton">
+                        Unlock My Surprise
+                        <span>♡</span>
+                    </button>
+
+                </div>
+
+                <p class="welcome-footer">
+                    Made with care, just for Shifa ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIRTHDAY REVEAL SCREEN -->
+        <section class="birthday-screen" id="birthdayScreen" hidden>
+
+            <div class="birthday-card">
+
+                <p class="birthday-label">
+                    A DAY FULL OF HAPPINESS
+                </p>
+
+                <div class="birthday-flower">🌷</div>
+
+                <h2>
+                    Happiest Birthday,
+                    <span>Shifa!</span>
+                </h2>
+
+                <p class="birthday-message">
+                    May Allah bless you with happiness,
+                    good health, success and endless
+                    beautiful moments.
+                </p>
+
+                <div class="dua-card">
+
+                    <p class="dua-heading">
+                        A Little Prayer For You
+                    </p>
+
+                    <p class="dua-text">
+                        May Allah bless your Duniya
+                        and Aakhirah. Ameen.
+                    </p>
+
+                    <p class="urdu-dua">
+                        آمین یا رب العالمین
+                    </p>
+
+                </div>
+
+                <button class="next-button" id="nextButton">
+                    Continue Your Surprise ♡
+                </button>
+
+                <p class="birthday-footer">
+                    Wishing you a beautiful year ahead.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+     PHASE 3: GALLERY INTRODUCTION
+================================= -->
+
+        <section class="gallery-intro" id="galleryIntro" hidden>
+
+            <div class="gallery-intro-card">
+
+                <p class="gallery-eyebrow">
+                    A COLLECTION OF BEAUTIFUL MOMENTS
+                </p>
+
+                <div class="gallery-flower">
+                    🌸
+                </div>
+
+                <h2>
+                    Explore Her
+                    <span>Beautiful World</span>
+                </h2>
+
+                <p class="gallery-description">
+                    Every picture holds a memory,
+                    every moment tells a little story.
+                    Take a look at this little collection
+                    of beautiful memories.
+                </p>
+
+                <!-- Decorative Polaroid -->
+                <div class="polaroid-container">
+
+                    <div class="polaroid polaroid-back">
+                        <div class="polaroid-placeholder">
+                            🌷
+                        </div>
+                    </div>
+
+                    <div class="polaroid polaroid-front">
+                        <div class="polaroid-placeholder">
+                            ♡
+                        </div>
+
+                        <p>A beautiful memory</p>
+                    </div>
+
+                </div>
+
+                <p class="gallery-small-text">
+                    A little world filled with lovely moments.
+                </p>
+
+                <button class="explore-gallery-button" id="exploreGalleryButton">
+                    Explore Gallery
+                    <span>♡</span>
+                </button>
+
+                <p class="gallery-footer">
+                    Made with care, just for Shifa
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Main JavaScript -->
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
