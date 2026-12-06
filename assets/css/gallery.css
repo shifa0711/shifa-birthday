@@ -1,5 +1,5 @@
 /* =================================
-   SHIFA PHOTO GALLERY
+   SHIFA - THE BEAUTY OF HER
 ================================= */
 
 .photo-gallery-page {
@@ -13,13 +13,21 @@
 
 .photo-gallery-hero {
   width: 100%;
-  max-width: 1050px;
-  padding: 55px 25px;
+  max-width: 1100px;
+  padding: 55px 30px;
   text-align: center;
-  background: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.82);
   border: 1px solid white;
   border-radius: 30px;
   box-shadow: 0 20px 60px rgba(115, 84, 102, 0.12);
+}
+
+/* =================================
+   HERO HEADER
+================================= */
+
+.gallery-header {
+  padding: 15px 10px 35px;
 }
 
 .gallery-eyebrow {
@@ -29,25 +37,34 @@
   letter-spacing: 3px;
 }
 
-.photo-gallery-hero h1 {
+.gallery-header h1 {
   margin-top: 25px;
   font-family: var(--heading-font);
-  font-size: clamp(38px, 7vw, 65px);
+  font-size: clamp(42px, 7vw, 70px);
+  line-height: 1.15;
   font-weight: 500;
   color: var(--muted-plum);
 }
 
-.photo-gallery-hero h1 span {
+.gallery-header h1 span {
   display: block;
   color: var(--dusty-rose);
   font-style: italic;
 }
 
 .gallery-description {
-  margin-top: 18px;
+  max-width: 500px;
+  margin: 20px auto 0;
   font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.9;
   color: #927a88;
+}
+
+.header-decoration {
+  margin-top: 22px;
+  color: #d8a6b9;
+  font-size: 23px;
+  letter-spacing: 9px;
 }
 
 /* =================================
@@ -55,30 +72,51 @@
 ================================= */
 
 .gallery-intro {
-  max-width: 520px;
-  margin: 40px auto 65px;
-  padding: 35px 22px;
-  border-radius: 24px;
+  max-width: 650px;
+  margin: 25px auto 75px;
+  padding: 45px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
   background: linear-gradient(135deg, #fff0f4, #f0e5f7);
+  box-shadow: 0 12px 35px rgba(115, 84, 102, 0.07);
 }
 
-.gallery-intro > span {
+.intro-flower {
+  display: block;
   font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.intro-label {
+  color: var(--dusty-rose);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
 }
 
 .gallery-intro h2 {
   margin-top: 15px;
   font-family: var(--heading-font);
-  font-size: 25px;
+  font-size: clamp(26px, 5vw, 35px);
   font-weight: 500;
   color: var(--muted-plum);
 }
 
-.gallery-intro p {
-  margin-top: 12px;
-  font-size: 13px;
-  line-height: 1.8;
+.gallery-intro > p:not(.intro-label) {
+  max-width: 490px;
+  margin: 15px auto 0;
   color: #927a88;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.intro-ending {
+  display: block;
+  margin-top: 25px;
+  color: var(--dusty-rose);
+  font-family: var(--heading-font);
+  font-style: italic;
+  font-size: 15px;
 }
 
 /* =================================
@@ -91,7 +129,7 @@
 }
 
 .memory-heading {
-  margin-bottom: 30px;
+  margin-bottom: 35px;
 }
 
 .memory-heading > p {
@@ -103,18 +141,19 @@
 
 .memory-heading h2,
 .gallery-quotes h2 {
-  margin-top: 12px;
+  margin-top: 13px;
   font-family: var(--heading-font);
-  font-size: clamp(27px, 5vw, 38px);
+  font-size: clamp(28px, 5vw, 42px);
   font-weight: 500;
   color: var(--muted-plum);
 }
 
 .memory-heading > span {
   display: block;
-  margin-top: 10px;
+  margin-top: 12px;
   color: #927a88;
   font-size: 13px;
+  line-height: 1.7;
 }
 
 /* =================================
@@ -124,18 +163,18 @@
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  gap: 22px;
 }
 
 .photo-card {
-  position: relative;
   min-width: 0;
-  padding: 9px 9px 15px;
-  background: #fff;
-  border: 1px solid rgba(215, 183, 199, 0.4);
-  border-radius: 14px;
-  box-shadow: 0 8px 25px rgba(115, 84, 102, 0.09);
+  padding: 9px 9px 17px;
+  background: #ffffff;
+  border: 1px solid rgba(215, 183, 199, 0.45);
+  border-radius: 17px;
+  box-shadow: 0 8px 25px rgba(115, 84, 102, 0.08);
   cursor: pointer;
+  text-align: center;
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
@@ -143,20 +182,25 @@
 }
 
 .photo-card:hover {
-  transform: translateY(-7px) rotate(-1deg);
-  box-shadow: 0 15px 35px rgba(115, 84, 102, 0.16);
+  transform: translateY(-7px);
+  box-shadow: 0 17px 35px rgba(115, 84, 102, 0.16);
 }
 
-.photo-card:nth-child(even):hover {
-  transform: translateY(-7px) rotate(1deg);
+.photo-card:focus-visible {
+  outline: 3px solid var(--dusty-rose);
+  outline-offset: 4px;
 }
+
+/* =================================
+   PHOTO FRAME
+================================= */
 
 .photo-frame {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 5;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 10px;
   background: linear-gradient(135deg, #fce8ef, #ede3f5);
 }
 
@@ -172,6 +216,10 @@
   transform: scale(1.06);
 }
 
+/* =================================
+   PHOTO PLACEHOLDER
+================================= */
+
 .photo-placeholder {
   position: absolute;
   inset: 0;
@@ -179,26 +227,57 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  color: #927a88;
+  gap: 13px;
+  padding: 10px;
   background: linear-gradient(135deg, #fff0f4, #f0e5f7);
 }
 
-.photo-placeholder span {
-  font-size: 35px;
+.placeholder-urdu {
+  color: #b77d9a;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 2;
 }
 
 .photo-placeholder small {
-  font-size: 11px;
-  letter-spacing: 1px;
+  color: #927a88;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
 }
 
+/* =================================
+   PHOTO CAPTION
+================================= */
+
 .photo-caption {
-  display: block;
-  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 13px 3px 0;
+}
+
+.caption-urdu {
+  color: #c17f9d;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 22px;
+  line-height: 2;
+}
+
+.caption-name {
   color: var(--muted-plum);
   font-family: var(--heading-font);
-  font-size: 15px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.caption-meaning {
+  max-width: 100%;
+  color: #927a88;
+  font-family: var(--body-font);
+  font-size: 11px;
+  line-height: 1.6;
 }
 
 /* =================================
@@ -222,14 +301,22 @@
 ================================= */
 
 .gallery-quotes {
-  margin-top: 80px;
-  padding: 45px 20px;
-  border-radius: 24px;
+  margin-top: 85px;
+  padding: 50px 25px;
+  border-radius: 25px;
   background: linear-gradient(135deg, #fff1f5, #f1e9f8);
 }
 
 .gallery-quotes h2 {
-  margin-bottom: 28px;
+  margin-bottom: 12px;
+}
+
+.quotes-description {
+  margin: 0 auto 30px;
+  max-width: 450px;
+  color: #927a88;
+  font-size: 13px;
+  line-height: 1.8;
 }
 
 #quoteList {
@@ -240,13 +327,14 @@
 
 .quote-card {
   padding: 22px 18px;
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 16px;
   color: #846c7b;
   font-family: var(--heading-font);
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 15px;
+  line-height: 1.8;
+  box-shadow: 0 5px 18px rgba(115, 84, 102, 0.04);
 }
 
 .quote-card::before {
@@ -258,6 +346,53 @@
 }
 
 /* =================================
+   CLOSING MESSAGE
+================================= */
+
+.gallery-closing {
+  margin: 65px auto 0;
+  padding: 40px 20px;
+  max-width: 650px;
+}
+
+.gallery-closing > span:first-child {
+  font-size: 38px;
+}
+
+.gallery-closing h2 {
+  margin-top: 18px;
+  color: var(--muted-plum);
+  font-family: var(--heading-font);
+  font-size: clamp(25px, 5vw, 34px);
+  font-weight: 500;
+}
+
+.gallery-closing > p:not(.closing-urdu) {
+  margin: 15px auto;
+  max-width: 480px;
+  color: #927a88;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.closing-urdu {
+  margin-top: 25px;
+  color: #c17f9d;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 27px;
+  line-height: 2.2;
+}
+
+.closing-footer {
+  display: block;
+  margin-top: 15px;
+  color: var(--dusty-rose);
+  font-family: var(--heading-font);
+  font-size: 15px;
+  font-style: italic;
+}
+
+/* =================================
    NAVIGATION
 ================================= */
 
@@ -265,7 +400,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 55px;
+  margin-top: 35px;
 }
 
 .read-letter-button,
@@ -309,7 +444,7 @@
   align-items: center;
   justify-content: center;
   padding: 55px 65px;
-  background: rgba(35, 25, 38, 0.94);
+  background: rgba(35, 25, 38, 0.96);
 }
 
 .photo-lightbox.active {
@@ -319,23 +454,50 @@
 .lightbox-content {
   max-width: 750px;
   width: 100%;
-  max-height: 85vh;
+  max-height: 90vh;
   text-align: center;
+  overflow-y: auto;
 }
 
-.lightbox-content img {
+.lightbox-content > img {
   max-width: 100%;
-  max-height: 75vh;
+  max-height: 68vh;
   object-fit: contain;
   border-radius: 12px;
   box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
 }
 
-.lightbox-content p {
-  margin-top: 15px;
+.lightbox-caption {
+  padding: 10px 12px 5px;
+}
+
+.lightbox-urdu {
+  color: #f0b9ce;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 29px;
+  line-height: 2.2;
+}
+
+.lightbox-caption h3 {
+  margin-top: 4px;
   color: white;
   font-family: var(--heading-font);
-  font-size: 17px;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.lightbox-caption > p:not(.lightbox-urdu) {
+  margin-top: 8px;
+  color: #e7d6e0;
+  font-size: 13px;
+}
+
+#lightboxCounter {
+  display: block;
+  margin-top: 12px;
+  color: #d5b6c7;
+  font-size: 11px;
+  letter-spacing: 2px;
 }
 
 .lightbox-close,
@@ -380,24 +542,58 @@
 }
 
 /* =================================
-   RESPONSIVE DESIGN
+   TABLET
 ================================= */
 
 @media (max-width: 850px) {
   .photo-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-  }
-}
-
-@media (max-width: 600px) {
-  .photo-gallery-page {
-    padding: 18px 12px;
+    gap: 17px;
   }
 
   .photo-gallery-hero {
-    padding: 40px 15px;
+    padding: 45px 22px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+  .photo-gallery-page {
+    padding: 16px 10px;
+  }
+
+  .photo-gallery-hero {
+    padding: 35px 13px;
     border-radius: 23px;
+  }
+
+  .gallery-header {
+    padding: 10px 5px 25px;
+  }
+
+  .gallery-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .gallery-header h1 {
+    font-size: clamp(39px, 10vw, 52px);
+  }
+
+  .gallery-description {
+    font-size: 13px;
+  }
+
+  .gallery-intro {
+    margin: 20px auto 55px;
+    padding: 32px 17px;
+  }
+
+  .gallery-intro > p:not(.intro-label) {
+    font-size: 12px;
   }
 
   .photo-grid {
@@ -406,45 +602,444 @@
   }
 
   .photo-card {
-    padding: 7px 7px 12px;
+    padding: 7px 7px 13px;
+    border-radius: 13px;
+  }
+
+  .photo-frame {
+    border-radius: 8px;
+  }
+
+  .placeholder-urdu {
+    font-size: 25px;
   }
 
   .photo-caption {
-    font-size: 13px;
+    gap: 3px;
+    padding-top: 10px;
   }
 
-  .gallery-intro {
-    padding: 30px 16px;
+  .caption-urdu {
+    font-size: 19px;
+  }
+
+  .caption-name {
+    font-size: 14px;
+  }
+
+  .caption-meaning {
+    font-size: 10px;
+    line-height: 1.5;
   }
 
   .gallery-quotes {
-    margin-top: 55px;
+    margin-top: 60px;
     padding: 35px 13px;
   }
 
   #quoteList {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 
   .quote-card {
-    font-size: 15px;
+    padding: 18px 15px;
+    font-size: 14px;
+  }
+
+  .gallery-closing {
+    margin-top: 40px;
+    padding: 30px 12px;
+  }
+
+  .gallery-navigation {
+    margin-top: 20px;
   }
 
   .photo-lightbox {
-    padding: 55px 45px;
+    padding: 55px 42px;
+  }
+
+  .lightbox-content > img {
+    max-height: 60vh;
   }
 
   .lightbox-nav {
-    width: 34px;
-    height: 45px;
-    font-size: 28px;
+    width: 32px;
+    height: 44px;
+    font-size: 27px;
   }
 
   .previous-photo {
-    left: 5px;
+    left: 4px;
   }
 
   .next-photo {
-    right: 5px;
+    right: 4px;
+  }
+
+  .lightbox-close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .lightbox-urdu {
+    font-size: 25px;
+  }
+
+  .lightbox-caption h3 {
+    font-size: 20px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-card {
+    animation: none;
+    transition: none;
+  }
+
+  .photo-frame img {
+    transition: none;
+  }
+}
+
+/* =================================
+   GALLERY INTRO - VERTICAL LAYOUT
+================================= */
+
+.gallery-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0;
+}
+
+.gallery-intro .intro-flower {
+  display: block;
+  margin: 0 auto 18px;
+}
+
+.gallery-intro .intro-label {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.gallery-intro h2 {
+  display: block;
+  width: 100%;
+  margin: 15px auto 0;
+  text-align: center;
+}
+
+.gallery-intro > p:not(.intro-label) {
+  display: block;
+  width: 100%;
+  max-width: 490px;
+  margin: 15px auto 0;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.gallery-intro .intro-ending {
+  display: block;
+  width: 100%;
+  margin: 25px auto 0;
+  text-align: center;
+}
+
+/* =========================================
+   PREMIUM GALLERY ANIMATION UPGRADE
+========================================= */
+
+/* Fix gallery intro styles inherited from style.css */
+.photo-gallery-hero > .gallery-intro {
+  min-height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  animation: introFloat 6s ease-in-out infinite;
+}
+
+@keyframes introFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Main gallery card entrance */
+.photo-gallery-hero {
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(15px);
+  animation: galleryPageEnter 1s ease both;
+}
+
+@keyframes galleryPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Soft moving decorative glow */
+.photo-gallery-hero::before,
+.photo-gallery-hero::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  filter: blur(65px);
+  opacity: 0.25;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.photo-gallery-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.photo-gallery-hero::before {
+  top: 5%;
+  left: -100px;
+  background: #e8a9c2;
+  animation: glowDrift 9s ease-in-out infinite alternate;
+}
+
+.photo-gallery-hero::after {
+  right: -100px;
+  bottom: 5%;
+  background: #cbb1e6;
+  animation: glowDrift 11s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes glowDrift {
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+  to {
+    transform: translate(35px, 25px) scale(1.25);
+  }
+}
+
+/* Header decorative movement */
+.header-decoration {
+  display: inline-block;
+  animation: decorationPulse 3s ease-in-out infinite;
+}
+
+@keyframes decorationPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+/* Flower animation */
+.intro-flower,
+.gallery-closing > span:first-child {
+  display: inline-block;
+  animation: flowerDance 4s ease-in-out infinite;
+}
+
+@keyframes flowerDance {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(8deg);
+  }
+}
+
+/* Scroll reveal */
+.gallery-reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.gallery-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Photo cards */
+.photo-card {
+  position: relative;
+  overflow: hidden;
+  transform-origin: center;
+  transition:
+    transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.4s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-10px) scale(1.025) rotate(-1deg);
+  box-shadow: 0 20px 40px rgba(115, 84, 102, 0.2);
+}
+
+.photo-card:nth-child(even):hover {
+  transform: translateY(-10px) scale(1.025) rotate(1deg);
+}
+
+.photo-frame {
+  overflow: hidden;
+}
+
+.photo-frame img {
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.photo-card:hover .photo-frame img {
+  transform: scale(1.1);
+}
+
+/* Urdu captions */
+.caption-urdu {
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.photo-card:hover .caption-urdu {
+  transform: translateY(-3px);
+  color: #d18aa8;
+}
+
+/* Quote cards */
+.quote-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+  animation: quoteAppear 0.7s ease both;
+}
+
+.quote-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 14px 30px rgba(115, 84, 102, 0.12);
+}
+
+.quote-card::after {
+  content: "♡";
+  position: absolute;
+  right: 15px;
+  bottom: 5px;
+  color: #d9a7b8;
+  opacity: 0.3;
+  font-size: 25px;
+}
+
+@keyframes quoteAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Closing message */
+.gallery-closing {
+  border-radius: 25px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 240, 245, 0.65),
+    rgba(240, 229, 247, 0.65)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+/* Buttons */
+.read-letter-button {
+  box-shadow: 0 8px 22px rgba(115, 84, 102, 0.15);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    letter-spacing 0.3s ease;
+}
+
+.read-letter-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(115, 84, 102, 0.25);
+  letter-spacing: 0.3px;
+}
+
+/* Lightbox entrance */
+.photo-lightbox.active .lightbox-content {
+  animation: lightboxEnter 0.4s ease both;
+}
+
+@keyframes lightboxEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .photo-gallery-hero,
+  .photo-gallery-hero::before,
+  .photo-gallery-hero::after,
+  .gallery-intro,
+  .intro-flower,
+  .gallery-closing > span:first-child,
+  .header-decoration {
+    animation: none !important;
+  }
+
+  .gallery-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .photo-card,
+  .quote-card,
+  .photo-frame img {
+    animation: none !important;
+    transition: none !important;
   }
 }

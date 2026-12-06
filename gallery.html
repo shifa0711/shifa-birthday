@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#FCE8EF">
 
-    <title>Her Beautiful World | Shifa</title>
+    <title>The Beauty of Her | Shifa</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
@@ -32,75 +32,166 @@
 
         <section class="photo-gallery-hero">
 
-            <p class="gallery-eyebrow">
-                A LITTLE COLLECTION OF MEMORIES
-            </p>
+            <!-- GALLERY HERO -->
 
-            <h1>
-                Her Beautiful
-                <span>World</span>
-            </h1>
+            <header class="gallery-header">
 
-            <p class="gallery-description">
-                Every picture has a story.
-                Every memory has a special place.
-            </p>
-
-            <div class="gallery-intro">
-                <span>🌷</span>
-                <h2>A Little World of Memories</h2>
-                <p>
-                    Twenty little moments, countless beautiful memories.
-                    A collection made just for you.
+                <p class="gallery-eyebrow">
+                    A PORTRAIT OF GRACE & BEAUTY
                 </p>
-            </div>
 
-            <div class="memory-section">
+                <h1>
+                    The Beauty
+                    <span>of Her</span>
+                </h1>
+
+                <p class="gallery-description">
+                    Twenty frames, twenty beautiful words,
+                    one extraordinary girl.
+                </p>
+
+                <div class="header-decoration">✧ ♡ ✧</div>
+
+            </header>
+
+
+            <!-- INTRODUCTION -->
+
+            <section class="gallery-intro">
+
+                <span class="intro-flower">🌷</span>
+
+                <p class="intro-label">JUST A LITTLE SOMETHING FOR YOU</p>
+
+                <h2>Beauty Beyond Words</h2>
+
+                <p>
+                    Some beauties cannot be described in words.
+                    They can only be admired, one picture at a time.
+                    Every frame holds a different charm,
+                    and every word is a little compliment for you.
+                </p>
+
+                <span class="intro-ending">Made with love, just for Shifa ♡</span>
+
+            </section>
+
+
+            <!-- PHOTO COLLECTION -->
+
+            <section class="memory-section">
+
                 <div class="memory-heading">
-                    <p>CAPTURED MOMENTS</p>
-                    <h2>Beautiful Memories</h2>
-                    <span>20 moments to make you smile ♡</span>
+
+                    <p>CAPTURED IN EVERY FRAME</p>
+
+                    <h2>Her Many Beautiful Shades</h2>
+
+                    <span>
+                        20 photographs, 20 words to describe your beauty ♡
+                    </span>
+
                 </div>
 
                 <div class="photo-grid" id="photoGrid"></div>
-            </div>
 
-            <div class="gallery-quotes" id="galleryQuotes">
-                <p class="gallery-eyebrow">A FEW LITTLE WORDS</p>
-                <h2>Little Reminders</h2>
+            </section>
+
+
+            <!-- QUOTES -->
+
+            <section class="gallery-quotes" id="galleryQuotes">
+
+                <p class="gallery-eyebrow">A FEW WORDS FROM THE HEART</p>
+
+                <h2>Words That Remind Me of You</h2>
+
+                <p class="quotes-description">
+                    Because some people deserve to be reminded
+                    how special they are.
+                </p>
+
                 <div id="quoteList"></div>
-            </div>
+
+            </section>
+
+
+            <!-- CLOSING MESSAGE -->
+
+            <section class="gallery-closing">
+
+                <span>🌸</span>
+
+                <h2>And Still, Words Fall Short...</h2>
+
+                <p>
+                    Twenty words are not enough to describe
+                    a beauty that is truly one of a kind.
+                </p>
+
+                <p class="closing-urdu" lang="ur" dir="rtl">
+                    ماشاءاللہ، بہت حسین
+                </p>
+
+                <span class="closing-footer">
+                    Always keep smiling, Shifa ♡
+                </span>
+
+            </section>
+
+
+            <!-- NAVIGATION -->
 
             <div class="gallery-navigation">
+
                 <a href="letter.html" class="read-letter-button">
                     Read Your Birthday Letter ♡
                 </a>
 
-                <a href="index.html" class="back-home">
-                    ← Back to Birthday Surprise
-                </a>
             </div>
 
         </section>
 
     </main>
 
+
     <!-- PHOTO LIGHTBOX -->
 
-    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-label="Photo viewer">
 
-        <button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">
+            ×
+        </button>
 
-        <button class="lightbox-nav previous-photo" id="previousPhoto" aria-label="Previous photo">‹</button>
+        <button class="lightbox-nav previous-photo" id="previousPhoto" aria-label="Previous photo">
+            ‹
+        </button>
 
         <div class="lightbox-content">
-            <img src="" alt="Memory photo" id="lightboxImage">
-            <p id="lightboxCaption"></p>
+
+            <img src="" alt="" id="lightboxImage">
+
+            <div class="lightbox-caption">
+
+                <p class="lightbox-urdu" id="lightboxUrdu" lang="ur" dir="rtl"></p>
+
+                <h3 id="lightboxName"></h3>
+
+                <p id="lightboxMeaning"></p>
+
+                <span id="lightboxCounter"></span>
+
+            </div>
+
         </div>
 
-        <button class="lightbox-nav next-photo" id="nextPhoto" aria-label="Next photo">›</button>
+        <button class="lightbox-nav next-photo" id="nextPhoto" aria-label="Next photo">
+            ›
+        </button>
 
     </div>
+
 
     <script src="assets/js/content.js"></script>
     <script src="assets/js/gallery.js"></script>
